@@ -1,0 +1,2 @@
+peft == 0.11.1, 
+datasets, transformers, torch, etc.
