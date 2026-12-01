@@ -73,4 +73,4 @@ Building an LLM pipeline on free cloud hardware rarely works on the first try. B
 ## 6. How to Reproduce
 1. Open the public [Kaggle Notebook](https://www.kaggle.com/code/umarsulyman/umar-sulyman-dsn-llm-track).
 2. Ensure the accelerator is set to **GPU T4 x2** and Internet is enabled.
-3. Run all cells sequentially to install dependencies, fine-tune the LoRA adapters, and generate `submission.csv` (3,486 rows).
+3. Run all cells sequentially to install dependencies, fine-tune the LoRA adapters, and generate `submission.csv` (3,486 rows). 
